@@ -1,0 +1,5 @@
+Welcome to GIT introduction.
+
+Git is a version controlling system.
+
+we can push local repository data into remote repository.
